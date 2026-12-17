@@ -57,6 +57,12 @@ This project also includes a simple dark-themed HTML dashboard:
 - `src/make_dashboard.py` - creates the dashboard from the cleaned CSV
 - `dashboard.html` - ready-to-open dashboard with key metrics, charts, and a top-popular-movies table
 
+![TMDB dashboard overview](image/tmdb-dashboard-1.png)
+
+![TMDB dashboard charts](image/tmdb-dashboard-2.png)
+
+![TMDB dashboard tables](image/tmdb-dashboard-3.png)
+
 To regenerate the dashboard:
 
 ```powershell
