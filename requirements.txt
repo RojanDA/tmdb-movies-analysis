@@ -1,0 +1,5 @@
+pandas>=2.0
+matplotlib>=3.7
+jupyter>=1.0
+nbclient>=0.9
+ipykernel>=6.0
